@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dark Pattern Detector</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="panel">
+    <header>
+      <div class="logo">🛡️</div>
+      <div>
+        <h1>Dark Pattern Detector</h1>
+        <p class="subtitle">A safer browsing experience</p>
+      </div>
+    </header>
+
+    <section class="score-card">
+      <p class="eyebrow">PAGE TRUST SCORE</p>
+      <div class="score-row">
+        <strong id="score">100</strong>
+        <span>/ 100</span>
+      </div>
+      <p id="score-message">No suspicious patterns detected yet.</p>
+    </section>
+
+    <section class="results">
+      <div class="section-heading">
+        <h2>Scan results</h2>
+        <span id="count" class="count">0</span>
+      </div>
+      <div id="result-list" class="result-list">
+        <p class="empty">Open a webpage to scan it.</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>Detections are signals for review, not proof of wrongdoing.</p>
+    </footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

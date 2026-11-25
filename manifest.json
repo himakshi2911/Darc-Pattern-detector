@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Dark Pattern Detector",
+  "version": "0.1.0",
+  "description": "Detects potentially manipulative design patterns on webpages.",
+  "permissions": ["activeTab", "storage"],
+  "action": {
+    "default_title": "Dark Pattern Detector",
+    "default_popup": "popup/popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content/detector.js"],
+      "css": ["content/highlights.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

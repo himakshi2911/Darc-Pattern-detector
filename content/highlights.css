@@ -1,0 +1,19 @@
+.dpd-suspicious {
+  outline: 3px solid #e53935 !important;
+  outline-offset: 3px !important;
+  background-color: rgba(229, 57, 53, 0.10) !important;
+  position: relative !important;
+}
+
+.dpd-suspicious::after {
+  content: "⚠ Possible dark pattern";
+  display: inline-block;
+  margin: 4px;
+  padding: 3px 7px;
+  border-radius: 4px;
+  background: #b71c1c;
+  color: #fff;
+  font: 600 11px/1.4 Arial, sans-serif;
+  vertical-align: middle;
+  z-index: 2147483647;
+}
